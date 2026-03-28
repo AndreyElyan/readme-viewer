@@ -1,0 +1,10 @@
+export default function HtmlPreview({ content }) {
+  return (
+    <iframe
+      srcDoc={content}
+      sandbox="allow-scripts"
+      className="w-full h-full border-0 bg-white"
+      title="HTML Preview"
+    />
+  );
+}
